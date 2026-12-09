@@ -1,84 +1,63 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3dd68c,50:a8e063,100:2ec4b6&height=160&section=header&text=Programming%20Languages%20Guide&fontSize=36&fontAlignY=40&animation=twinkling&fontColor=ffffff" width="100%"/>
+<!-- Header Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:064E3B,50:059669,100:10B981&height=165&section=header&text=Programming%20Languages%20Guide&fontSize=36&fontAlignY=40&fontColor=ffffff&desc=Interactive%20Field%20Guide%20to%2052%20Programming%20Languages&descAlignY=63&descAlign=50" width="100%" alt="Programming Languages Guide Banner"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=700&size=24&duration=2800&pause=900&color=3dd68c,a8e063,2ec4b6&center=true&vCenter=true&width=780&lines=%D8%B1%D8%A7%D9%87%D9%86%D9%85%D8%A7%DB%8C+%DB%B5%DB%B2+%D8%B2%D8%A8%D8%A7%D9%86+%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87%E2%80%8C%D9%86%D9%88%DB%8C%D8%B3%DB%8C;Use+Cases+%E2%80%A2+Code+Samples+%E2%80%A2+Learning+Paths;Made+by+Sina+Shojaeian+(3INA3)" alt="Typing SVG" />
-
-</div>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
-
-<br/>
-
-<div align="center">
-
-### 🌐 Live Demo | مشاهده آنلاین
-
-<a href="https://3ina3.github.io/programming-languages-guide/">
-  <img src="https://img.shields.io/badge/Live_Demo-3ina3.github.io-3dd68c?style=for-the-badge&logo=github&logoColor=white" alt="Live Demo"/>
-</a>
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=900&color=10B981&center=true&vCenter=true&width=820&lines=راهنمای+تعاملی+۵۲+زبان+برنامه‌نویسی;Use+Cases+%7C+Code+Samples+%7C+Learning+Paths;Web%2C+Mobile%2C+Systems%2C+Data+%26+Game+Dev;By+Sina+Shojaeian+(3INA3)" alt="Typing SVG" />
 
 <br/><br/>
 
-**👉 [https://3ina3.github.io/programming-languages-guide/](https://3ina3.github.io/programming-languages-guide/)**
+[![Live Demo](https://img.shields.io/badge/Live_Demo-3ina3.github.io-059669?style=for-the-badge&logo=githubpages&logoColor=white)](https://3ina3.github.io/programming-languages-guide/)
+[![Languages](https://img.shields.io/badge/Coverage-52%20Languages-10B981?style=for-the-badge)]()
+[![UI](https://img.shields.io/badge/Design-RTL%20%26%20Responsive-0D9488?style=for-the-badge)]()
 
 </div>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
+---
 
 ## 📖 درباره پروژه | About the Project
 
-**فارسی**  
-راهنمای تعاملی و فارسی **۵۲ زبان برنامه‌نویسی**.  
-هر زبان شامل توضیح کوتاه، کاربردهای رایج، نکته کاربردی و یک نمونه کد ساده است تا به یادگیرنده کمک کند زبان مناسب مسیر خودش را انتخاب کند.
-
-مناسب دانشجویان مهندسی کامپیوتر، برنامه‌نویسی، علاقه‌مندان به توسعه وب، موبایل، سیستم و داده.
-
-**English**  
-An interactive field guide covering **52 important programming languages**.  
-Each entry includes a short description, common use cases, a practical note, and a minimal code sample — designed to help learners choose the right language for their goals.
-
-Ideal for Computer Engineering students, developers, and anyone exploring web, mobile, systems or data paths.
+**فارسی:** راهنمای تعاملی و فارسی **۵۲ زبان برنامه‌نویسی**؛ برای هر زبان توضیح کوتاه، کاربردهای رایج، یک نکته عملی و نمونه کد خوانا ارائه شده است تا دانشجویان مهندسی کامپیوتر و علاقه‌مندان برنامه‌نویسی بتوانند زبان مناسب مسیر خود را هوشمندانه انتخاب کنند.  
+**English:** An interactive field guide covering **52 programming languages**, each paired with a concise overview, common use cases, practical tips, and a minimal readable code snippet to help Computer Engineering students and developers choose the right language for their path.
 
 ---
 
-## ✨ ویژگی‌ها | Features
+## ✨ ویژگی‌ها | Key Features
 
-| Feature | توضیح | Description |
-|---------|--------|-------------|
-| 🔍 **جستجوی هوشمند** | جست‌وجو روی نام و کاربردها | Smart search by name & use cases |
-| 🏷️ **فیلتر حوزه‌ای** | وب، موبایل، سیستم، داده، بازی و ... | Category filters (web, mobile, systems…) |
-| 💻 **نمونه کد** | کد کوتاه و خوانا برای هر زبان | Minimal readable code samples |
-| 🎯 **مسیر یادگیری** | پیشنهاد مسیر بر اساس هدف | Suggested learning paths by goal |
-| 🌿 **رابط کاربری مدرن** | تم طبیعت، انیمیشن نرم، RTL کامل | Modern nature-inspired UI with smooth animations |
-| 🇮🇷 **راست‌چین کامل** | طراحی کاملاً RTL و فارسی‌محور | Fully RTL Persian-first design |
-| 📱 **ریسپانسیو** | سازگار با موبایل، تبلت و دسکتاپ | Fully responsive (mobile, tablet, desktop) |
+| Feature | فارسی | English |
+| :--- | :--- | :--- |
+| 🔍 **جستجوی هوشمند** | جست‌وجوی سریع بر اساس نام زبان و کاربردها | Instant search across language names and use cases |
+| 🏷️ **فیلتر حوزه‌ای** | دسته‌بندی وب، موبایل، سیستم، داده، بازی و اسکریپت‌نویسی | Domain filters for web, mobile, systems, data, and games |
+| 💻 **نمونه کد کاربردی** | قطعه کد کوتاه و استاندارد برای درک ساختار هر زبان | Minimal, readable code snippets for every language |
+| 🎯 **مسیر یادگیری** | پیشنهاد نقشه راه بر اساس هدف شغلی یا تحصیلی | Goal-oriented learning path recommendations |
+| 🌿 **رابط کاربری مدرن** | طراحی الهام‌گرفته از طبیعت با انیمیشن‌های نرم | Nature-inspired UI with smooth micro-interactions |
+| 📱 **راست‌چین و واکنش‌گرا** | رابط فارسی RTL سازگار با موبایل، تبلت و دسکتاپ | RTL Persian-first layout responsive on all devices |
 
 ---
 
-## 🛡️ کپی‌رایت | Copyright
+## 🧭 حوزه‌های پوشش‌داده‌شده | Covered Domains
 
-<div align="center">
+* **توسعه وب (Web Development):** فرانت‌اند، بک‌اند و توسعه فول‌استک
+* **برنامه‌نویسی سیستم و تعبیه‌شده (Systems & Embedded):** مدیریت حافظه، کرنل و سخت‌افزار
+* **علم داده و هوش مصنوعی (Data Science & AI):** پردازش داده، یادگیری ماشین و محاسبات علمی
+* **توسعه موبایل و بازی (Mobile & Game Dev):** اپلیکیشن‌های بومی، چندسکویی و موتورهای بازی
 
-**© ۱۴۰۵ / ۲۰۲۶ · سینا شجاعیان (3INA3)**  
-تمام حقوق این راهنما محفوظ است.  
-هرگونه کپی، فروش، بازنشر یا استفاده تجاری بدون مجوز کتبی ممنوع است.
+---
 
-**© 2026 Sina Shojaeian (3INA3)**  
-All Rights Reserved.  
-Unauthorized copying, redistribution or commercial use is strictly prohibited.
+## 🚀 نحوه استفاده | How to Use
 
-**Digital Document ID:** `3INA3-LANGS-20261113-999D84A2`  
-Official source: [github.com/3INA3](https://github.com/3INA3)
+**فارسی:**
+1. وارد نسخه آنلاین از طریق **[Live Demo](https://3ina3.github.io/programming-languages-guide/)** شوید یا `index.html` را دانلود و در مرورگر باز کنید.
+2. بر اساس حوزه مورد نظر فیلتر کنید یا نام زبان را جست‌وجو نمایید.
+3. نمونه کدها و مسیر پیشنهادی هر زبان را بررسی کنید.
 
-</div>
+**English:**
+1. Open the **[Live Demo](https://3ina3.github.io/programming-languages-guide/)** or download `index.html` and open it directly in your browser.
+2. Filter by development domain or search directly by language name.
+3. Explore code snippets and suggested learning paths for each language.
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
-
-<div align="center">
-
-Made with ❤️ by **Sina Shojaeian (3INA3)**
-
-</div>
+```bash
+# No build or dependencies required — open index.html directly in your browser
+# بدون نیاز به نصب — فایل index.html را مستقیماً در مرورگر باز کنید
